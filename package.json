@@ -1,0 +1,36 @@
+{
+  "name": "laminar-cdk",
+  "version": "0.1.1",
+  "description": "AWS CDK deployment for Laminar platform on Fargate",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "cdk": "cdk",
+    "deploy": "cdk deploy",
+    "destroy": "cdk destroy",
+    "synth": "cdk synth",
+    "diff": "cdk diff",
+    "generate-secrets": "ts-node scripts/generate-secrets.ts"
+  },
+  "keywords": [
+    "aws",
+    "cdk",
+    "fargate",
+    "ecs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "aws-cdk-lib": "^2.150.0",
+    "constructs": "^10.3.0",
+    "source-map-support": "^0.5.21"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0",
+    "aws-cdk": "^2.150.0",
+    "ts-node": "^10.9.2"
+  }
+}
+
